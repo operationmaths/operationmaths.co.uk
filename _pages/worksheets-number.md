@@ -19,6 +19,7 @@ section_order:
   - Metric conversions
   - Mean, Median, Mode and Range
   - Ratio
+  - Rounding
   - Word problems
 layout: worksheet-topic
 permalink: /worksheets-number/
