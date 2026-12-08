@@ -139,6 +139,21 @@ body { transition: padding-bottom 0.2s ease; }
 .qg-btn-outline:hover { background: #f3f4f6; }
 
 .qg-topic-block { margin-bottom: 1.75rem; }
+.qg-mixed-block { margin-bottom: 1.75rem; }
+.qg-mixed-block .qg-topic-head { justify-content: flex-end; margin-bottom: 0.75rem; }
+
+/* Output action buttons: fixed size so nothing moves when the wording changes */
+.qg-action { width: 200px; height: 48px; border: none; border-radius: 8px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 700; color: #fff; cursor: pointer; transition: background 0.12s; }
+.qg-action-headings { background: var(--purple); }
+.qg-action-headings:hover { background: var(--purple-dark); }
+.qg-action-shuffle { background: var(--orange); color: #0f1120; }
+.qg-action-shuffle:hover { background: var(--orange-dark); }
+.qg-action-print { display: flex; flex-direction: column; overflow: hidden; cursor: default; }
+.qg-action-print.worksheet { background: var(--green-dark); }
+.qg-action-print.working { background: var(--blue-dark); }
+.qg-action-print button { height: 26px; padding-top: 4px; border: none; background: none; color: #fff; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 700; line-height: 1; cursor: pointer; }
+.qg-action-print label { height: 22px; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 12px; font-weight: 400; cursor: pointer; }
+.qg-action-print input { width: 13px; height: 13px; margin: 0; cursor: pointer; }
 .qg-topic-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 12px; border-radius: 6px; display: inline-block; margin-bottom: 0.75rem; color: #fff; }
 .qg-q-list { display: flex; flex-direction: column; gap: 8px; }
 .qg-q-item { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 12px 16px; display: flex; align-items: flex-start; gap: 16px; }
@@ -237,8 +252,8 @@ body { transition: padding-bottom 0.2s ease; }
     margin-top: -1.5px;
   }
   .qg-print-working .qg-q-list > .qg-q-item:first-child { margin-top: 0; }
-  .qg-print-working .qg-q-num { display: none; }
-  .qg-print-working .qg-q-text { padding: 10px 14px; font-size: 15px; flex: 0 0 auto; }
+  .qg-print-working .qg-q-num { display: block; padding: 6px 14px 0; font-size: 11px; color: #111827; }
+  .qg-print-working .qg-q-text { padding: 2px 14px 10px; font-size: 15px; flex: 0 0 auto; }
   .qg-print-working .qg-working-space { display: block !important; flex: 1; }
 }
 
@@ -253,6 +268,9 @@ body { transition: padding-bottom 0.2s ease; }
   .page-hero h1 { font-size: 28px; }
   .page-hero p { font-size: 15px; }
   .qg-q-item { flex-wrap: wrap; }
+  .qg-out-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+  .qg-action { width: 100%; font-size: 13px; }
+  .qg-action-print button { font-size: 12px; }
   .qg-q-right { flex-direction: row; align-items: center; min-width: unset; width: 100%; justify-content: flex-start; }
   .qg-chip-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .qg-chip { min-height: 84px; font-size: 12px; }
@@ -341,7 +359,11 @@ function qgSelectedInPageOrder() {
 }
 
 let qgSelected = new Set();
-let qgIncludeAnswers = false;
+let qgAnswersWorksheet = false;
+let qgAnswersWorking = false;
+let qgItems = [];           // generated questions, in topic order
+let qgOrder = [];           // the order they are currently shown in
+let qgShowHeadings = true;
 
 function qgChipId(topic) { return 'qg-chip-' + topic.toLowerCase().replace(/[^a-z0-9]/g, '-'); }
 
@@ -457,40 +479,82 @@ function qgGenerate() {
   const topicStrandMap = {};
   QG_STRANDS.forEach(strand => qgAllTopics(strand).forEach(t => { topicStrandMap[t] = strand; }));
 
-  let html = `
+  qgItems = [];
+  qgSelectedInPageOrder().forEach(topic => {
+    const bank = QG_BANK[topic] || [];
+    qgShuffle(bank).slice(0, Math.min(qcount, bank.length)).forEach(item => {
+      qgItems.push({ id: qgItems.length, topic: topic, colour: topicStrandMap[topic].dotColor, item: item });
+    });
+  });
+  qgOrder = qgItems.slice();
+  qgShowHeadings = true;
+
+  const out = document.getElementById('qg-output');
+  out.innerHTML = `
     <div class="qg-out-header">
       <span class="qg-out-title">Generated questions</span>
       <div class="qg-out-actions">
-        <label class="qg-check"><input type="checkbox" onchange="qgIncludeAnswers = this.checked" ${qgIncludeAnswers ? 'checked' : ''}>Include answers</label>
-        <button class="btn btn-green" onclick="qgPrint(false)">Print worksheet</button>
-        <button class="btn btn-blue" onclick="qgPrint(true)">Print with working space</button>
+        <button type="button" class="qg-action qg-action-headings" id="qg-headings-btn" onclick="qgToggleHeadings()">Hide topic headings</button>
+        <button type="button" class="qg-action qg-action-shuffle" onclick="qgShuffleQuestions()">Shuffle questions</button>
+        <div class="qg-action qg-action-print worksheet">
+          <button type="button" onclick="qgPrint(false)">Print worksheet</button>
+          <label><input type="checkbox" onchange="qgAnswersWorksheet = this.checked" ${qgAnswersWorksheet ? 'checked' : ''}>Include answers</label>
+        </div>
+        <div class="qg-action qg-action-print working">
+          <button type="button" onclick="qgPrint(true)">Print with working space</button>
+          <label><input type="checkbox" onchange="qgAnswersWorking = this.checked" ${qgAnswersWorking ? 'checked' : ''}>Include answers</label>
+        </div>
       </div>
-    </div>`;
+    </div>
+    <div id="qg-list"></div>`;
 
+  qgRenderQuestions();
+  out.style.display = 'block';
+  out.classList.remove('qg-print-working');
+  document.getElementById('qg-gen-btn').textContent = 'Generate new questions';
+  out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// Draws the questions and the printed answer page in the current order, with or without headings
+function qgRenderQuestions() {
+  const list = document.getElementById('qg-list');
+  // Remember which answers are open so shuffling does not close them
+  const open = new Set(Array.from(list.querySelectorAll('.qg-answer.vis')).map(e => e.id));
+
+  const groups = [];
+  qgOrder.forEach(q => {
+    const last = groups[groups.length - 1];
+    if (last && (!qgShowHeadings || last.topic === q.topic)) last.questions.push(q);
+    else groups.push({ topic: q.topic, colour: q.colour, questions: [q] });
+  });
+
+  let html = '';
   let answerListHtml = '';
   let n = 0;
-  qgSelectedInPageOrder().forEach(topic => {
-    const strand = topicStrandMap[topic];
-    const bank = QG_BANK[topic] || [];
-    const picked = qgShuffle(bank).slice(0, Math.min(qcount, bank.length));
+  groups.forEach((group, gi) => {
+    const label = qgShowHeadings ? `<span class="qg-topic-label" style="background:${group.colour}">${group.topic}</span>` : '';
+    const toggleBtn = gi === 0 ? `<button class="qg-btn-outline" id="qg-toggle-all-btn" onclick="qgToggleAllAnswers()">Show all answers</button>` : '';
+    const blockClass = qgShowHeadings ? 'qg-topic-block' : 'qg-mixed-block';
+    const answerLabel = qgShowHeadings ? `<span class="qg-ans-topic-label" style="background:${group.colour}">${group.topic}</span>` : '';
 
-    const toggleBtn = n === 0 ? `<button class="qg-btn-outline" id="qg-toggle-all-btn" onclick="qgToggleAllAnswers()">Show all answers</button>` : '';
-    html += `<div class="qg-topic-block"><div class="qg-topic-head"><span class="qg-topic-label" style="background:${strand.dotColor}">${topic}</span>${toggleBtn}</div><div class="qg-q-list">`;
-    answerListHtml += `<div class="qg-ans-topic"><span class="qg-ans-topic-label" style="background:${strand.dotColor}">${topic}</span><div class="qg-ans-page-list">`;
+    html += `<div class="${blockClass}"><div class="qg-topic-head">${label}${toggleBtn}</div><div class="qg-q-list">`;
+    answerListHtml += `<div class="qg-ans-topic">${answerLabel}<div class="qg-ans-page-list">`;
 
-    picked.forEach(item => {
+    group.questions.forEach(q => {
       n++;
-      const uid = 'qg-ans-' + n;
+      const item = q.item;
+      const uid = 'qg-ans-' + q.id;
+      const vis = open.has(uid);
       const diagHtml = item.diagram ? `<div class="qg-diagram">${item.diagram}</div>` : '';
       html += `<div class="qg-q-item">
         <span class="qg-q-num">${n}.</span>
         <div class="qg-q-main">
           <span class="qg-q-text">${qgFormatMaths(item.q)}</span>
           ${diagHtml}
-          <span class="qg-answer" id="${uid}">${qgFormatMaths(item.a)}</span>
+          <span class="qg-answer${vis ? ' vis' : ''}" id="${uid}">${qgFormatMaths(item.a)}</span>
         </div>
         <div class="qg-q-right">
-          <button class="qg-show-btn" onclick="qgToggleAnswer('${uid}', this)">Show answer</button>
+          <button class="qg-show-btn" onclick="qgToggleAnswer('${uid}', this)">${vis ? 'Hide answer' : 'Show answer'}</button>
         </div>
         <div class="qg-working-space"></div>
       </div>`;
@@ -505,23 +569,34 @@ function qgGenerate() {
     answerListHtml += `</div></div>`;
   });
 
-  html += `<div class="qg-answer-page">
+  list.innerHTML = html + `<div class="qg-answer-page">
     <h2 class="qg-answer-page-title">Answers</h2>
     ${answerListHtml}
   </div>`;
+  qgSyncToggleAllLabel();
+  document.getElementById('qg-headings-btn').textContent = qgShowHeadings ? 'Hide topic headings' : 'Show topic headings';
+}
 
-  const out = document.getElementById('qg-output');
-  out.innerHTML = html;
-  out.style.display = 'block';
-  out.classList.remove('qg-print-working');
-  document.getElementById('qg-gen-btn').textContent = 'Generate new questions';
-  out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+// Showing the headings again also puts the questions back into topic order
+function qgToggleHeadings() {
+  qgShowHeadings = !qgShowHeadings;
+  if (qgShowHeadings) qgOrder = qgItems.slice();
+  qgRenderQuestions();
+}
+
+// Mixed questions cannot sit under topic headings, so shuffling hides them
+function qgShuffleQuestions() {
+  const before = qgOrder.map(q => q.id).join();
+  do { qgOrder = qgShuffle(qgOrder); }
+  while (qgOrder.length > 1 && qgOrder.map(q => q.id).join() === before);
+  qgShowHeadings = false;
+  qgRenderQuestions();
 }
 
 function qgPrint(withWorking) {
   const out = document.getElementById('qg-output');
   out.classList.toggle('qg-print-working', withWorking);
-  out.classList.toggle('qg-print-answers', qgIncludeAnswers);
+  out.classList.toggle('qg-print-answers', withWorking ? qgAnswersWorking : qgAnswersWorksheet);
   requestAnimationFrame(() => {
     requestAnimationFrame(() => window.print());
   });
