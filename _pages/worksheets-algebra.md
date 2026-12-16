@@ -9,6 +9,7 @@ section_order:
   - Factorise
   - Expand and factorise
   - Sequences
+  - Graphs
 layout: worksheet-topic
 permalink: /worksheets-algebra/
 topic_key: algebra
