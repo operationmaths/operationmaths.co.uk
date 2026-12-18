@@ -31,7 +31,7 @@ permalink: /maths-sats-papers/
 <div class="om-body">
     <div class="promo-card">
       <div class="promo-thumb" aria-hidden="true">
-        <img src="{{ site.baseurl }}/assets/images/2027-Maths-SATs-front.jpg" alt="2027 Maths SATs ebook cover" style="width:100%; height:100%; object-fit:cover; border-radius:6px;">
+        <img src="{{ site.baseurl }}/assets/images/2027-Maths-SATs-front.jpg" alt="2027 Maths SATs ebook cover" width="240" height="320" loading="lazy" decoding="async">
       </div>
       <div class="promo-text">
         <strong>Preparing for the 2027 maths SATs?</strong>
