@@ -10,10 +10,10 @@ permalink: /maths-sats-papers/
     <h1>Past Key Stage 2 maths <em>SATs papers</em></h1>
     <p>All Year 6 maths SATs papers from 2016 to 2026 – free to view and download, with mark schemes included.</p>
     <p class="om-hero-note">Contains material developed by the Standards and Testing Agency and licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener noreferrer">Open Government Licence v3.0</a>.</p>
-    <div style="margin-top:1.75rem; text-align:center;">
+    <div style="margin-top:4px; text-align:center;">
       <a href="{{ site.baseurl }}/maths-sats-scores/" class="jump-link" style="background:#f7941e; border-color:#f7941e; color:#fff;">SATs scores and pass marks →</a>
     </div>
-    <nav class="jump-links" aria-label="Jump to year" style="margin-top:12px;">
+    <nav class="jump-links" aria-label="Jump to year" style="margin-top:36px;">
       <a href="#y2026" class="jump-link">2026</a>
       <a href="#y2025" class="jump-link">2025</a>
       <a href="#y2024" class="jump-link">2024</a>
