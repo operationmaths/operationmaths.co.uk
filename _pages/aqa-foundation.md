@@ -9,7 +9,10 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <h1>AQA GCSE maths <em>Foundation papers</em></h1>
     <p>All AQA GCSE maths Foundation past papers from 2017 to 2025 – free to view and download, with mark schemes included. All PDFs are easy-print with no blank pages, so nothing is printed by accident.</p>
     <p class="om-hero-note">Past papers are the copyright of <a href="https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300" target="_blank" rel="noopener noreferrer">AQA</a> and are provided here for revision purposes.</p>
-    <nav class="jump-links" aria-label="Jump to year">
+    <div style="margin-top:4px; text-align:center;">
+      <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" class="jump-link" style="background:var(--orange); border-color:var(--orange); color:#fff;">GCSE grade boundaries →</a>
+    </div>
+    <nav class="jump-links" aria-label="Jump to year" style="margin-top:36px;">
       <a href="#y2025jun" class="jump-link">June 2025</a>
       <a href="#y2024nov" class="jump-link">November 2024</a>
       <a href="#y2024jun" class="jump-link">June 2024</a>
@@ -33,12 +36,10 @@ permalink: /maths-gcse-papers/aqa-foundation/
   </div>
 
   <div class="om-body">
-    <div class="om-section-hd" style="justify-content: flex-end;">
-  <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation">View grade boundaries</a>
-</div>
     <!-- ── JUNE 2025 ── -->
     <section id="y2025jun" class="year-section">
       <h2 class="section-heading">June 2025</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>160 out of 240</strong> · Grade 5 (strong pass): <strong>188</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -84,6 +85,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2024 ── -->
     <section id="y2024nov" class="year-section">
       <h2 class="section-heading">November 2024</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>157 out of 240</strong> · Grade 5 (strong pass): <strong>186</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -129,6 +131,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── JUNE 2024 ── -->
     <section id="y2024jun" class="year-section">
       <h2 class="section-heading">June 2024</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>157 out of 240</strong> · Grade 5 (strong pass): <strong>186</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -174,6 +177,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2023 ── -->
     <section id="y2023nov" class="year-section">
       <h2 class="section-heading">November 2023</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>135 out of 240</strong> · Grade 5 (strong pass): <strong>166</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -219,6 +223,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── JUNE 2023 ── -->
     <section id="y2023jun" class="year-section">
       <h2 class="section-heading">June 2023</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>158 out of 240</strong> · Grade 5 (strong pass): <strong>189</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -264,6 +269,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2022 ── -->
     <section id="y2022nov" class="year-section">
       <h2 class="section-heading">November 2022</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>130 out of 240</strong> · Grade 5 (strong pass): <strong>167</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -309,6 +315,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── JUNE 2022 ── -->
     <section id="y2022jun" class="year-section">
       <h2 class="section-heading">June 2022</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>135 out of 240</strong> · Grade 5 (strong pass): <strong>172</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -354,6 +361,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2021 ── -->
     <section id="y2021nov" class="year-section">
       <h2 class="section-heading">November 2021</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>108 out of 240</strong> · Grade 5 (strong pass): <strong>145</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -399,6 +407,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2020 ── -->
     <section id="y2020nov" class="year-section">
       <h2 class="section-heading">November 2020</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>116 out of 240</strong> · Grade 5 (strong pass): <strong>146</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -444,6 +453,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2019 ── -->
     <section id="y2019nov" class="year-section">
       <h2 class="section-heading">November 2019</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>134 out of 240</strong> · Grade 5 (strong pass): <strong>162</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -489,6 +499,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── JUNE 2019 ── -->
     <section id="y2019jun" class="year-section">
       <h2 class="section-heading">June 2019</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>122 out of 240</strong> · Grade 5 (strong pass): <strong>157</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -524,7 +535,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
             </div>
             <div class="paper-btns">
               <a href="{{ site.baseurl }}/pdfs/gcse-aqa-foundation/GCSE-AQA-2019-June-Foundation-Paper-3.pdf" class="btn btn-blue">View paper <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
-              <a href="{{ site.baseurl }}/pdfs/gcse-aqa-foundation/GCSE-AQA-2019-June-Foundation-Paper-3-Mark-Scheme.PDF" class="btn btn-green">Mark scheme <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
+              <a href="{{ site.baseurl }}/pdfs/gcse-aqa-foundation/GCSE-AQA-2019-June-Foundation-Paper-3-Mark-Scheme.pdf" class="btn btn-green">Mark scheme <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
             </div>
           </div>
         </div>
@@ -534,6 +545,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2018 ── -->
     <section id="y2018nov" class="year-section">
       <h2 class="section-heading">November 2018</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>121 out of 240</strong> · Grade 5 (strong pass): <strong>153</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -579,6 +591,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── JUNE 2018 ── -->
     <section id="y2018jun" class="year-section">
       <h2 class="section-heading">June 2018</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>125 out of 240</strong> · Grade 5 (strong pass): <strong>161</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -624,6 +637,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── NOVEMBER 2017 ── -->
     <section id="y2017nov" class="year-section">
       <h2 class="section-heading">November 2017</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>127 out of 240</strong> · Grade 5 (strong pass): <strong>157</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -669,6 +683,7 @@ permalink: /maths-gcse-papers/aqa-foundation/
     <!-- ── JUNE 2017 ── -->
     <section id="y2017jun" class="year-section">
       <h2 class="section-heading">June 2017</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>124 out of 240</strong> · Grade 5 (strong pass): <strong>156</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
