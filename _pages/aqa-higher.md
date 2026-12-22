@@ -9,7 +9,10 @@ permalink: /maths-gcse-papers/aqa-higher/
     <h1>AQA GCSE maths <em>Higher papers</em></h1>
     <p>All AQA GCSE maths Higher past papers from 2017 to 2025 – free to view and download, with mark schemes included. All PDFs are easy-print with no blank pages, so nothing is printed by accident.</p>
     <p class="om-hero-note">Past papers are the copyright of <a href="https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300" target="_blank" rel="noopener noreferrer">AQA</a> and are provided here for revision purposes.</p>
-    <nav class="jump-links" aria-label="Jump to year">
+    <div style="margin-top:4px; text-align:center;">
+      <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" class="jump-link" style="background:var(--orange); border-color:var(--orange); color:#fff;">GCSE grade boundaries →</a>
+    </div>
+    <nav class="jump-links" aria-label="Jump to year" style="margin-top:36px;">
       <a href="#y2025jun" class="jump-link">June 2025</a>
       <a href="#y2024nov" class="jump-link">November 2024</a>
       <a href="#y2024jun" class="jump-link">June 2024</a>
@@ -33,12 +36,10 @@ permalink: /maths-gcse-papers/aqa-higher/
   </div>
 
   <div class="om-body">
-    <div class="om-section-hd" style="justify-content: flex-end;">
-  <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher">View grade boundaries</a>
-</div>
     <!-- ── JUNE 2025 ── -->
     <section id="y2025jun" class="year-section">
       <h2 class="section-heading">June 2025</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>63 out of 240</strong> · Grade 7: <strong>164</strong> · Grade 9: <strong>219</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -84,6 +85,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2024 ── -->
     <section id="y2024nov" class="year-section">
       <h2 class="section-heading">November 2024</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>61 out of 240</strong> · Grade 7: <strong>157</strong> · Grade 9: <strong>212</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -129,6 +131,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── JUNE 2024 ── -->
     <section id="y2024jun" class="year-section">
       <h2 class="section-heading">June 2024</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>61 out of 240</strong> · Grade 7: <strong>163</strong> · Grade 9: <strong>219</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -174,6 +177,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2023 ── -->
     <section id="y2023nov" class="year-section">
       <h2 class="section-heading">November 2023</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>44 out of 240</strong> · Grade 7: <strong>150</strong> · Grade 9: <strong>206</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -219,6 +223,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── JUNE 2023 ── -->
     <section id="y2023jun" class="year-section">
       <h2 class="section-heading">June 2023</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>59 out of 240</strong> · Grade 7: <strong>158</strong> · Grade 9: <strong>214</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -264,6 +269,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2022 ── -->
     <section id="y2022nov" class="year-section">
       <h2 class="section-heading">November 2022</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>48 out of 240</strong> · Grade 7: <strong>143</strong> · Grade 9: <strong>201</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -309,6 +315,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── JUNE 2022 ── -->
     <section id="y2022jun" class="year-section">
       <h2 class="section-heading">June 2022</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>51 out of 240</strong> · Grade 7: <strong>156</strong> · Grade 9: <strong>214</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -354,6 +361,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2021 ── -->
     <section id="y2021nov" class="year-section">
       <h2 class="section-heading">November 2021</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>34 out of 240</strong> · Grade 7: <strong>119</strong> · Grade 9: <strong>192</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -399,6 +407,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2020 ── -->
     <section id="y2020nov" class="year-section">
       <h2 class="section-heading">November 2020</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>39 out of 240</strong> · Grade 7: <strong>124</strong> · Grade 9: <strong>194</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -444,6 +453,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2019 ── -->
     <section id="y2019nov" class="year-section">
       <h2 class="section-heading">November 2019</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>49 out of 240</strong> · Grade 7: <strong>137</strong> · Grade 9: <strong>199</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -489,6 +499,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── JUNE 2019 ── -->
     <section id="y2019jun" class="year-section">
       <h2 class="section-heading">June 2019</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>43 out of 240</strong> · Grade 7: <strong>136</strong> · Grade 9: <strong>206</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -534,6 +545,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2018 ── -->
     <section id="y2018nov" class="year-section">
       <h2 class="section-heading">November 2018</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>37 out of 240</strong> · Grade 7: <strong>126</strong> · Grade 9: <strong>194</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -579,6 +591,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── JUNE 2018 ── -->
     <section id="y2018jun" class="year-section">
       <h2 class="section-heading">June 2018</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>47 out of 240</strong> · Grade 7: <strong>138</strong> · Grade 9: <strong>201</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -624,6 +637,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── NOVEMBER 2017 ── -->
     <section id="y2017nov" class="year-section">
       <h2 class="section-heading">November 2017</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>40 out of 240</strong> · Grade 7: <strong>124</strong> · Grade 9: <strong>194</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -669,6 +683,7 @@ permalink: /maths-gcse-papers/aqa-higher/
     <!-- ── JUNE 2017 ── -->
     <section id="y2017jun" class="year-section">
       <h2 class="section-heading">June 2017</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>46 out of 240</strong> · Grade 7: <strong>125</strong> · Grade 9: <strong>189</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#aqa-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
