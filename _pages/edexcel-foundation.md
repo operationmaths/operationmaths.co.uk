@@ -9,7 +9,10 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <h1>Edexcel GCSE maths <em>Foundation papers</em></h1>
     <p>All Edexcel GCSE maths Foundation past papers from 2017 to 2025 – free to view and download, with mark schemes included. All PDFs are easy-print with no blank pages, so nothing is printed by accident.</p>
     <p class="om-hero-note">Past papers are the copyright of <a href="https://qualifications.pearson.com/en/qualifications/edexcel-gcses/mathematics-2015.html" target="_blank" rel="noopener noreferrer">Pearson</a> and are provided here for revision purposes.</p>
-    <nav class="jump-links" aria-label="Jump to year">
+    <div style="margin-top:4px; text-align:center;">
+      <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" class="jump-link" style="background:var(--orange); border-color:var(--orange); color:#fff;">GCSE grade boundaries →</a>
+    </div>
+    <nav class="jump-links" aria-label="Jump to year" style="margin-top:36px;">
       <a href="#y2025jun" class="jump-link">June 2025</a>
       <a href="#y2024nov" class="jump-link">November 2024</a>
       <a href="#y2024jun" class="jump-link">June 2024</a>
@@ -34,13 +37,10 @@ permalink: /maths-gcse-papers/edexcel-foundation/
 
   <div class="om-body">
 
-    <div class="om-section-hd" style="justify-content: flex-end;">
-      <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation">View grade boundaries</a>
-    </div>
-
     <!-- ── JUNE 2025 ── -->
     <section id="y2025jun" class="year-section">
       <h2 class="section-heading">June 2025</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>144 out of 240</strong> · Grade 5 (strong pass): <strong>175</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -86,6 +86,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2024 ── -->
     <section id="y2024nov" class="year-section">
       <h2 class="section-heading">November 2024</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>141 out of 240</strong> · Grade 5 (strong pass): <strong>174</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -131,6 +132,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── JUNE 2024 ── -->
     <section id="y2024jun" class="year-section">
       <h2 class="section-heading">June 2024</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>142 out of 240</strong> · Grade 5 (strong pass): <strong>175</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -176,6 +178,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2023 ── -->
     <section id="y2023nov" class="year-section">
       <h2 class="section-heading">November 2023</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>140 out of 240</strong> · Grade 5 (strong pass): <strong>175</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -221,6 +224,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── JUNE 2023 ── -->
     <section id="y2023jun" class="year-section">
       <h2 class="section-heading">June 2023</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>147 out of 240</strong> · Grade 5 (strong pass): <strong>182</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -266,6 +270,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2022 ── -->
     <section id="y2022nov" class="year-section">
       <h2 class="section-heading">November 2022</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>135 out of 240</strong> · Grade 5 (strong pass): <strong>173</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -311,6 +316,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── JUNE 2022 ── -->
     <section id="y2022jun" class="year-section">
       <h2 class="section-heading">June 2022</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>135 out of 240</strong> · Grade 5 (strong pass): <strong>173</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -356,6 +362,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2021 ── -->
     <section id="y2021nov" class="year-section">
       <h2 class="section-heading">November 2021</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>134 out of 240</strong> · Grade 5 (strong pass): <strong>166</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -401,6 +408,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2020 ── -->
     <section id="y2020nov" class="year-section">
       <h2 class="section-heading">November 2020</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>136 out of 240</strong> · Grade 5 (strong pass): <strong>165</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -446,6 +454,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2019 ── -->
     <section id="y2019nov" class="year-section">
       <h2 class="section-heading">November 2019</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>142 out of 240</strong> · Grade 5 (strong pass): <strong>166</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -491,6 +500,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── JUNE 2019 ── -->
     <section id="y2019jun" class="year-section">
       <h2 class="section-heading">June 2019</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>149 out of 240</strong> · Grade 5 (strong pass): <strong>184</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -536,6 +546,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2018 ── -->
     <section id="y2018nov" class="year-section">
       <h2 class="section-heading">November 2018</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>132 out of 240</strong> · Grade 5 (strong pass): <strong>167</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -581,6 +592,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── JUNE 2018 ── -->
     <section id="y2018jun" class="year-section">
       <h2 class="section-heading">June 2018</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>136 out of 240</strong> · Grade 5 (strong pass): <strong>169</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -626,6 +638,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2017 ── -->
     <section id="y2017nov" class="year-section">
       <h2 class="section-heading">November 2017</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>113 out of 240</strong> · Grade 5 (strong pass): <strong>145</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
@@ -671,6 +684,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── JUNE 2017 ── -->
     <section id="y2017jun" class="year-section">
       <h2 class="section-heading">June 2017</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>122 out of 240</strong> · Grade 5 (strong pass): <strong>158</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
