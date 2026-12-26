@@ -285,7 +285,7 @@ body_class: page-gcse-question-bank has-bottom-bar
   .builder-actions{display:flex;gap:10px;align-items:center;}
   .builder-left{display:flex;gap:14px;align-items:center;}
   /* Print worksheet button with the Include answers tick box inside it, as on the Question Generator page */
-  .print-action{display:flex;flex-direction:column;overflow:hidden;width:200px;height:48px;border-radius:8px;background:var(--green-dark);color:#fff;}
+  .print-action{display:flex;flex-direction:column;overflow:hidden;width:160px;height:48px;border-radius:8px;background:var(--green-dark);color:#fff;}
   .print-action button{height:26px;padding-top:4px;border:none;background:none;color:#fff;font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:700;line-height:1;cursor:pointer;}
   .print-action label{height:22px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:.75rem;font-weight:400;color:#fff;white-space:nowrap;cursor:pointer;}
   .print-action input{width:13px;height:13px;margin:0;cursor:pointer;}
