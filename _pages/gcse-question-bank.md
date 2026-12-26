@@ -11,6 +11,7 @@ body_class: page-gcse-question-bank has-bottom-bar
   :root{
     --blue:#1c75bc;      /* Number */
     --green:#009444;     /* Algebra */
+    --green-dark:#007a38;
     --purple:#800080;    /* Statistics */
     --orange:#f7941e;    /* Geometry and measures */
     --amber:#a15c1f;      /* Ratio, proportion and rates of change */
@@ -283,7 +284,12 @@ body_class: page-gcse-question-bank has-bottom-bar
   .builder-info strong{color:var(--orange);}
   .builder-actions{display:flex;gap:10px;align-items:center;}
   .builder-left{display:flex;gap:14px;align-items:center;}
-  .answers-toggle-label{display:flex;align-items:center;gap:7px;font-size:.85rem;color:#fff;white-space:nowrap;cursor:pointer;}
+  /* Print worksheet button with the Include answers tick box inside it, as on the Question Generator page */
+  .print-action{display:flex;flex-direction:column;overflow:hidden;width:200px;height:48px;border-radius:8px;background:var(--green-dark);color:#fff;}
+  .print-action button{height:26px;padding-top:4px;border:none;background:none;color:#fff;font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:700;line-height:1;cursor:pointer;}
+  .print-action label{height:22px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:.75rem;font-weight:400;color:#fff;white-space:nowrap;cursor:pointer;}
+  .print-action input{width:13px;height:13px;margin:0;cursor:pointer;}
+  @media (max-width:480px){.print-action{width:100%;}.builder-actions{flex:1 1 100%;}}
   .print-answers{display:none;}
   /* Holds the worksheet's cards during printing only. It is built from the
      saved selection, not from whatever happens to be drawn in the grid. */
@@ -296,7 +302,7 @@ body_class: page-gcse-question-bank has-bottom-bar
   .btn-ghost{background:transparent;color:#fff;border:1px solid #454863;}
   .btn-ghost:hover{background:#1c1e33;}
 
-  .no-results{padding:60px 0;text-align:center;color:var(--muted);}
+  .no-results{grid-column:1/-1;padding:60px 0;text-align:center;color:var(--muted);}
   .load-more-wrap{display:flex;justify-content:center;padding:8px 0 40px;margin-top:-72px;}
   .btn-loadmore{background:var(--navy);color:#fff;border:none;font-weight:700;}
   .btn-loadmore:hover{background:#1c1e33;}
@@ -499,11 +505,10 @@ body_class: page-gcse-question-bank has-bottom-bar
       <div class="builder-info"><strong id="selCount">0</strong> <span id="selWord">questions</span> selected &nbsp;·&nbsp; <span id="selMarks">0</span> <span id="marksWord">marks</span> total</div>
     </div>
     <div class="builder-actions">
-      <label class="answers-toggle-label">
-        <input type="checkbox" id="includeAnswersToggle">
-        Include answers
-      </label>
-      <button class="btn btn-primary" id="printSelected">Print worksheet</button>
+      <div class="print-action">
+        <button type="button" id="printSelected">Print worksheet</button>
+        <label><input type="checkbox" id="includeAnswersToggle">Include answers</label>
+      </div>
     </div>
   </div>
 </div>
@@ -886,14 +891,36 @@ function openModal(idx){
   modalIndex=idx;
   answerVisible=false;
   document.getElementById("modalOverlay").classList.remove('hidden');
-  renderModal();
+  renderModal('top');
 }
-function renderModal(){
+// Moving to another question always starts at the top of it. Showing the
+// answer scrolls just far enough that the top of the answer is in view
+// (keeping as much of the question visible as will fit). Hiding the answer
+// leaves the scroll position alone.
+function scrollModalAnswerIntoView(){
+  const sc=document.getElementById("modalContent");
+  const box=sc.querySelector('.answer-box');
+  if(!box)return;
+  const sr=sc.getBoundingClientRect(), br=box.getBoundingClientRect();
+  const top=br.top-sr.top+sc.scrollTop, bottom=br.bottom-sr.top+sc.scrollTop;
+  const target=Math.min(bottom-sc.clientHeight+16, top-12);
+  if(target>sc.scrollTop) sc.scrollTop=target;
+}
+function renderModal(mode){
+  const prevScroll=document.getElementById("modalContent").scrollTop;
   const q=currentList[modalIndex];
   if(!q)return;
   document.getElementById("modalBox").style.setProperty('--strand',STRANDS[q.strand]);
   document.getElementById("modalHeader").innerHTML=questionHeaderHTML(q);
-  document.getElementById("modalContent").innerHTML=questionCardHTML(q, answerVisible);
+  const sc=document.getElementById("modalContent");
+  sc.innerHTML=questionCardHTML(q, answerVisible);
+  sc.scrollTop = mode==='top' ? 0 : prevScroll;
+  if(mode==='answer' && answerVisible){
+    // Images may still be settling, so measure again as each one loads
+    const go=()=>scrollModalAnswerIntoView();
+    requestAnimationFrame(go);
+    sc.querySelectorAll('img').forEach(im=>{ if(!im.complete) im.addEventListener('load',go,{once:true}); });
+  }
   document.getElementById("modalCount").textContent=`Question ${modalIndex+1} of ${currentList.length}`;
   document.getElementById("modalPrev").disabled=modalIndex<=0;
   document.getElementById("modalNext").disabled=modalIndex>=currentList.length-1;
@@ -901,19 +928,19 @@ function renderModal(){
   cb.checked=state.selected.has(q.id);
   cb.onchange=()=>{toggleSelect(q.id);};
   document.getElementById("modalAnswerToggle").textContent=answerVisible?'Hide answer':'Show answer';
-  document.getElementById("modalAnswerToggle").onclick=()=>{answerVisible=!answerVisible;renderModal();};
+  document.getElementById("modalAnswerToggle").onclick=()=>{answerVisible=!answerVisible;renderModal('answer');};
   document.getElementById("modalPrintBtn").onclick=()=>{printOne(q.id);};
   preloadMany([currentList[modalIndex+1],currentList[modalIndex+2],currentList[modalIndex-1]]);
 }
 document.getElementById("modalClose").addEventListener('click',()=>{document.getElementById("modalOverlay").classList.add('hidden');render();});
 document.getElementById("modalOverlay").addEventListener('click',e=>{if(e.target.id==="modalOverlay"){document.getElementById("modalOverlay").classList.add('hidden');render();}});
-document.getElementById("modalPrev").addEventListener('click',()=>{if(modalIndex>0){modalIndex--;answerVisible=false;renderModal();}});
-document.getElementById("modalNext").addEventListener('click',()=>{if(modalIndex<currentList.length-1){modalIndex++;answerVisible=false;renderModal();}});
+document.getElementById("modalPrev").addEventListener('click',()=>{if(modalIndex>0){modalIndex--;answerVisible=false;renderModal('top');}});
+document.getElementById("modalNext").addEventListener('click',()=>{if(modalIndex<currentList.length-1){modalIndex++;answerVisible=false;renderModal('top');}});
 document.addEventListener('keydown',e=>{
   if(document.getElementById("modalOverlay").classList.contains('hidden'))return;
   if(e.key==="Escape"){document.getElementById("modalOverlay").classList.add('hidden');render();}
-  if(e.key==="ArrowLeft" && modalIndex>0){modalIndex--;answerVisible=false;renderModal();}
-  if(e.key==="ArrowRight" && modalIndex<currentList.length-1){modalIndex++;answerVisible=false;renderModal();}
+  if(e.key==="ArrowLeft" && modalIndex>0){modalIndex--;answerVisible=false;renderModal('top');}
+  if(e.key==="ArrowRight" && modalIndex<currentList.length-1){modalIndex++;answerVisible=false;renderModal('top');}
 });
 
 // ---- Image preloading -------------------------------------------------
