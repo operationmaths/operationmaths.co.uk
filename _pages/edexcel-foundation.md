@@ -41,6 +41,7 @@ permalink: /maths-gcse-papers/edexcel-foundation/
     <!-- ── NOVEMBER 2025 ── -->
     <section id="y2025nov" class="year-section">
       <h2 class="section-heading">November 2025</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>143 out of 240</strong> · Grade 5 (strong pass): <strong>174</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-foundation" style="color:#1c75bc; font-weight:700;">All grades</a></p>
       <div class="year-card">
         <div class="paper-list">
           <div class="paper-row">
