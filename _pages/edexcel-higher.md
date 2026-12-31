@@ -13,6 +13,7 @@ permalink: /maths-gcse-papers/edexcel-higher/
       <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-higher" class="jump-link" style="background:var(--orange); border-color:var(--orange); color:#fff;">GCSE grade boundaries →</a>
     </div>
     <nav class="jump-links" aria-label="Jump to year" style="margin-top:36px;">
+      <a href="#y2025nov" class="jump-link">November 2025</a>
       <a href="#y2025jun" class="jump-link">June 2025</a>
       <a href="#y2024nov" class="jump-link">November 2024</a>
       <a href="#y2024jun" class="jump-link">June 2024</a>
@@ -36,6 +37,52 @@ permalink: /maths-gcse-papers/edexcel-higher/
   </div>
 
   <div class="om-body">
+    <!-- ── NOVEMBER 2025 ── -->
+    <section id="y2025nov" class="year-section">
+      <h2 class="section-heading">November 2025</h2>
+      <p style="margin:0 0 12px; font-size:14px; line-height:1.6;">Grade 4 (standard pass): <strong>51 out of 240</strong> · Grade 7: <strong>153</strong> · Grade 9: <strong>211</strong> · <a href="{{ site.baseurl }}/gcse-grade-boundaries/#edexcel-higher" style="color:#1c75bc; font-weight:700;">All grades</a></p>
+      <div class="year-card">
+        <div class="paper-list">
+          <div class="paper-row">
+            <div class="paper-thumb" aria-hidden="true"><img src="{{ site.baseurl }}/assets/images/gcse-papers/GCSE-Edexcel-2025-November-Higher-Paper-1.jpg" alt=""></div>
+            <div class="paper-info">
+              <div class="paper-tag tag-higher">Higher</div>
+              <div class="paper-name">Paper 1: non-calculator</div>
+              <div class="paper-type">80 marks · 1 hour 30 minutes</div>
+            </div>
+            <div class="paper-btns">
+              <a href="{{ site.baseurl }}/pdfs/gcse-edexcel-higher/GCSE-Edexcel-2025-November-Higher-Paper-1.pdf" class="btn btn-blue">View paper <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
+              <a href="{{ site.baseurl }}/pdfs/gcse-edexcel-higher/GCSE-Edexcel-2025-November-Higher-Paper-1-Mark-Scheme.pdf" class="btn btn-green">Mark scheme <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
+            </div>
+          </div>
+          <div class="paper-row">
+            <div class="paper-thumb" aria-hidden="true"><img src="{{ site.baseurl }}/assets/images/gcse-papers/GCSE-Edexcel-2025-November-Higher-Paper-2.jpg" alt=""></div>
+            <div class="paper-info">
+              <div class="paper-tag tag-higher">Higher</div>
+              <div class="paper-name">Paper 2: calculator</div>
+              <div class="paper-type">80 marks · 1 hour 30 minutes</div>
+            </div>
+            <div class="paper-btns">
+              <a href="{{ site.baseurl }}/pdfs/gcse-edexcel-higher/GCSE-Edexcel-2025-November-Higher-Paper-2.pdf" class="btn btn-blue">View paper <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
+              <a href="{{ site.baseurl }}/pdfs/gcse-edexcel-higher/GCSE-Edexcel-2025-November-Higher-Paper-2-Mark-Scheme.pdf" class="btn btn-green">Mark scheme <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
+            </div>
+          </div>
+          <div class="paper-row">
+            <div class="paper-thumb" aria-hidden="true"><img src="{{ site.baseurl }}/assets/images/gcse-papers/GCSE-Edexcel-2025-November-Higher-Paper-3.jpg" alt=""></div>
+            <div class="paper-info">
+              <div class="paper-tag tag-higher">Higher</div>
+              <div class="paper-name">Paper 3: calculator</div>
+              <div class="paper-type">80 marks · 1 hour 30 minutes</div>
+            </div>
+            <div class="paper-btns">
+              <a href="{{ site.baseurl }}/pdfs/gcse-edexcel-higher/GCSE-Edexcel-2025-November-Higher-Paper-3.pdf" class="btn btn-blue">View paper <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
+              <a href="{{ site.baseurl }}/pdfs/gcse-edexcel-higher/GCSE-Edexcel-2025-November-Higher-Paper-3-Mark-Scheme.pdf" class="btn btn-green">Mark scheme <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ── JUNE 2025 ── -->
     <section id="y2025jun" class="year-section">
       <h2 class="section-heading">June 2025</h2>
