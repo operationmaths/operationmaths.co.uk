@@ -31,13 +31,31 @@ permalink: /books/
     </div>
     <div class="book-card">
       <div class="book-covers">
-        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-Edexcel-coming-soon.svg" alt="2027 GCSE Maths Edexcel ebook, coming soon">
+        <svg width="140" height="220" viewBox="0 0 140 220" role="img" aria-label="2027 GCSE Maths Edexcel ebook, coming soon" text-anchor="middle" style="font-family:'DM Sans',sans-serif; max-width:100%; height:auto;">
+          <rect x="0.5" y="0.5" width="139" height="219" fill="#fff" stroke="#e5e7eb"/>
+          <rect x="10" y="10" width="120" height="155" fill="#1c75bc"/>
+          <text x="70" y="45" font-size="24" font-weight="700" fill="#fff">2027</text>
+          <text x="70" y="73" font-size="17" font-weight="300" fill="#fff">GCSE Maths</text>
+          <text x="70" y="96" font-size="17" font-weight="700" fill="#fff">Edexcel</text>
+          <rect x="22" y="118" width="96" height="30" fill="#fff"/>
+          <text x="70" y="137" font-size="12" font-weight="700" fill="#1c75bc">Coming soon</text>
+          <text x="70" y="197" font-size="12" font-weight="700" fill="#0f1120">Operation Maths</text>
+        </svg>
       </div>
       <div class="book-title">2027 GCSE Maths Edexcel</div>
     </div>
     <div class="book-card">
       <div class="book-covers">
-        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-AQA-coming-soon.svg" alt="2027 GCSE Maths AQA ebook, coming soon">
+        <svg width="140" height="220" viewBox="0 0 140 220" role="img" aria-label="2027 GCSE Maths AQA ebook, coming soon" text-anchor="middle" style="font-family:'DM Sans',sans-serif; max-width:100%; height:auto;">
+          <rect x="0.5" y="0.5" width="139" height="219" fill="#fff" stroke="#e5e7eb"/>
+          <rect x="10" y="10" width="120" height="155" fill="#009444"/>
+          <text x="70" y="45" font-size="24" font-weight="700" fill="#fff">2027</text>
+          <text x="70" y="73" font-size="17" font-weight="300" fill="#fff">GCSE Maths</text>
+          <text x="70" y="96" font-size="17" font-weight="700" fill="#fff">AQA</text>
+          <rect x="22" y="118" width="96" height="30" fill="#fff"/>
+          <text x="70" y="137" font-size="12" font-weight="700" fill="#009444">Coming soon</text>
+          <text x="70" y="197" font-size="12" font-weight="700" fill="#0f1120">Operation Maths</text>
+        </svg>
       </div>
       <div class="book-title">2027 GCSE Maths AQA</div>
     </div>
