@@ -139,6 +139,9 @@ body.game-on #om-games .seats{gap:3px;margin-bottom:2px}body.game-on #om-games .
 #om-games .game-info{max-width:1190px;margin:10px auto 34px;padding:0 max(2vw,16px);color:var(--mid)}#om-games .game-info h2{text-align:left;font-size:22px;color:var(--ink);margin:26px 0 8px}#om-games .game-info h3{font-size:16px;letter-spacing:0;text-transform:none;color:var(--ink);margin:14px 0 2px}#om-games .game-info p{max-width:75ch}#om-games .game-info p+p{margin-top:8px}#om-games .game-info ul{list-style:disc;padding-left:20px;margin:0;text-align:left;font-weight:400;columns:2;column-gap:40px}#om-games .game-info li{margin:0 0 5px;break-inside:avoid}#om-games .game-info a{color:var(--blue-dark)}body.game-on #om-games .game-info,#om-games #p-snakes:has(.inlobby)~.game-info{display:none}@media(max-width:760px){#om-games .game-info{padding:0 16px}#om-games .game-info ul{columns:1}}
 /* the wording under the game lines up with the picture and the options */
 #om-games .game-info p{max-width:none}#om-games .game-info ul{columns:1;margin-top:8px}@media(min-width:691px) and (max-width:1000px){#om-games .game-info{padding-inline:10px}}
+/* phones: Join a game sits below Start game, and the question and answer are a little smaller */
+@media(max-width:690px),(pointer:coarse) and (max-height:500px){#om-games #two{grid-template-columns:1fr}}
+@media(max-width:690px){#om-games #af .ask{font-size:30px}#om-games #af .ask.long{font-size:20px}}
 </style>
 
 <section class="om-hero" style="min-height:0; padding: 4rem 2rem 1rem;">
@@ -378,7 +381,7 @@ const where=()=>{if(!CODES)S.on=false;$('where').hidden=!CODES||!+S.set.mode;$('
 // Start game is in colour once everything is chosen. Join a game always is, unless playing against the computer. Clicking Join a game swaps it for the box to type a code
 const chosen=()=>{const s=S.set;return !!(ready(s)&&s.n&&s.mode&&(s.mode==='cpu'||S.on!==null))},joinOk=()=>S.set.mode!=='cpu';
 let boxOpen=false;
-function foot(open=boxOpen){open=boxOpen=open&&joinOk();const typed=$('jc')?.value||'';$('two').className='two '+(CODES?open?'open':'':'one');$('two').innerHTML='<button class="game-start" id="go">Start game</button>'+(!CODES?'':open?'<div class="join"><input id="jc" aria-label="Game code" placeholder="Game code" maxlength="9" autocomplete="off" autocapitalize="characters"><button type="button" id="jgo">Join</button></div>':'<button type="button" class="game-start alt" id="jopen" '+(joinOk()?'':'disabled')+'>Join a game</button>');$('go').disabled=!chosen();
+function foot(open=boxOpen){open=boxOpen=open&&joinOk();const typed=$('jc')?.value||'';$('two').className='two '+(CODES?open?'open':'':'one');$('two').innerHTML='<button class="game-start" id="go">Start game</button>'+(!CODES?'':open?'<div class="join"><input id="jc" aria-label="Game code" placeholder="Game code" maxlength="9" enterkeyhint="go" autocomplete="off" autocapitalize="characters"><button type="button" id="jgo">Join</button></div>':'<button type="button" class="game-start alt" id="jopen" '+(joinOk()?'':'disabled')+'>Join a game</button>');$('go').disabled=!chosen();
  // the first group with nothing chosen is the one that stands out
  const F=[...root.querySelectorAll('#setup fieldset')],un=e=>e.querySelector('#modes')?!S.set.mode||S.set.mode!=='cpu'&&S.on===null:e.closest('#opts')&&S.set.kind==='rnd'?!ready(S.set):!e.querySelector(':checked'),x=F.find(un);let past=false;F.forEach(e=>{const on=e===x||!!x?.closest('#opts')&&S.set.kind==='rnd'&&!!e.closest('#opts');e.classList.toggle('next',on);e.disabled=past&&!on;past||=e===x});if(open)$('jc').value=typed}
 $('two').onclick=e=>{if(e.target.id==='jopen'){foot(true);focus('jc')}if(e.target.id==='jgo')joinGame($('jc').value)};
@@ -408,7 +411,7 @@ function view(){const g=S.g,m=S.set.mode;shell();if(!g)return;
  else{const my=g.phase==='ask'&&!c,k=S.set.kind,q=g.q,t=q?q.q:'',ch=k==='fdp';
   h=`${die(g.die,g.spin)}<button type="button" class="game-next" id="roll" aria-label="${g.more?'Roll again':'Roll the dice'}. ${whose(m,p)}" ${g.phase!=='roll'||c?'disabled':''}>${g.more?'ROLL AGAIN':'ROLL'}</button><form id="af" class="${g.phase==='roll'&&q?'done':''}"><label ${ch?'':'for="ans"'} class="ask ${['rnd','fdp','mult'].includes(k)?'long':''} ${k==='fon'?'fr':''}"><span>${show(t)}</span></label>`
    +(ch?`<div class="opts" role="group" aria-label="Choose the answer">${[0,1,2].map(i=>`<button type="button" id="o${i}" class="opt ${q&&g.said!=null?(q.c[i]===q.a?'yes':q.c[i]===g.said?'no':''):''}" data-o="${i}" ${my?'':'disabled'}>${q?show(q.c[i]):'?'}</button>`).join('')}</div>`
-   :`<input type="text" class="ans" id="ans" inputmode="${DEC.includes(k)?'decimal':'numeric'}" autocomplete="off" maxlength="9" placeholder="?" ${my?'':'disabled'} value="${esc(g.said??'')}"><button class="game-next" ${my?'':'disabled'}>Check</button>`)+'</form>'}
+   :`<input type="text" class="ans" id="ans" enterkeyhint="done" inputmode="${DEC.includes(k)?'decimal':'numeric'}" autocomplete="off" maxlength="9" placeholder="?" ${my?'':'disabled'} value="${esc(g.said??'')}"><button class="game-next" ${my?'':'disabled'}>Check</button>`)+'</form>'}
  $('act').innerHTML=h;fit();say(g)}
 // a long question is made just small enough to fit its space, so nothing below it moves
 function fit(){const a=root.querySelector('#af .ask');if(!a)return;const s=a.firstChild;s.style.fontSize='';const w=a.clientWidth/s.offsetWidth;if(w<1)s.style.fontSize=parseFloat(getComputedStyle(s).fontSize)*w*.98+'px';if($('ans'))$('ans').style.fontSize=getComputedStyle(s).fontSize}
@@ -440,7 +443,7 @@ async function answer(a,far){if(!far)tell('answer',a);const g=S.g,m=S.set.mode,i
  const j=road.length&&to!==from||!from?S.js.find(j=>j.a===to):null;
  if(j){const up=j.b>j.a;tail(up?` Up the ladder to ${j.b}!`:` Down the snake to ${j.b}!`);g.tone=up?'yes':'no';say(g);await wait(700);if(id!==run)return;
   g.pos[p]=j.b;const A=xy(n,j.a),B=xy(n,j.b),z=at[p][2];await glide(p,[at[p],...(up?[A,B]:spine(A,B)).map(q=>[q[0],q[1],z]),spot(p,j.b)],1500);if(id!==run)return}
- if(won()){view();await wait(1500);if(id!==run)return;g.phase='over';view();focus('again');if(!c)launchConfetti();return}
+ if(won()){view();await wait(1500);if(id!==run)return;g.phase='over';view();focus('again');if(!c&&mine(p))launchConfetti();return}
  if(far6)tail(' A 6, so roll again!');view();await wait(600);if(id===run)next(far6)}
 async function next(same){const g=S.g;g.more=!!same;if(!same)g.turn=(g.turn+1)%g.pos.length;g.phase='roll';view();if(isCpu(S.set.mode,g.turn)){const id=run;await wait(1400);if(id===run)roll()} // with the pause above, about 2 seconds
  else  focus('roll')}
@@ -448,6 +451,12 @@ $('game').onclick=e=>{const g=S.g,i=e.target.id;const o=e.target.closest('[data-
 $('change').onclick=e=>askLeave();
 document.getElementById('snakes-and-ladders').onclick=e=>{e.preventDefault();askLeave()};
 $('game').onsubmit=e=>{e.preventDefault();const g=S.g;if(g.phase!=='ask')return;if(!$('ans'))return;const v=tidy($('ans').value);if(!good(v)){g.log='Type your answer as a number.';g.tone='';return say(g)}answer(v)};
+// an iPhone's number keypad has no Enter key, only a tick above the numbers, and that tick just closes the keypad.
+// So on an iPhone, closing the keypad enters the answer, unless the page was touched just before, or the player has gone to another app or box
+if(/iPhone|iPod/.test(navigator.userAgent)){let touched=-1e9;for(const t of ['touchstart','touchmove','touchend','pointerdown'])document.addEventListener(t,()=>{touched=performance.now()},{capture:true,passive:true});
+ let hid=0;document.addEventListener('visibilitychange',()=>{hid++});addEventListener('pagehide',()=>{hid++});
+ $('game').addEventListener('focusout',e=>{const a=e.target,g=S.g,q=g?.q,was=touched,h=hid;if(a.id!=='ans'||e.relatedTarget||!q||g.phase!=='ask'||performance.now()-touched<700)return;
+  setTimeout(()=>{if(S.g===g&&g.phase==='ask'&&g.q===q&&$('ans')===a&&document.activeElement!==a&&touched===was&&hid===h&&!document.hidden&&!$('quit').open&&good(tidy(a.value)))answer(tidy(a.value))},400)})}
 
 /* ---------- Game codes: the same game on different devices ---------- */
 // One shared record holds each game: the settings, the names and a numbered list of moves. Every device plays the moves in order.
