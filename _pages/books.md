@@ -10,7 +10,7 @@ permalink: /books/
   <p>A selection of books available on Amazon to support learning the foundations of maths.</p>
   <p style="color:#6b7280;font-size:13px;font-weight:300;margin-top:0.5rem;">(As an Amazon Associate I earn from qualifying purchases.)</p>
   <nav class="jump-links" aria-label="Jump to section" style="margin-top:1.75rem;">
-    <a href="#ebook" class="jump-link">eBook</a>
+    <a href="#ebook" class="jump-link">eBooks</a>
     <a href="#number-facts" class="jump-link">Number facts</a>
     <a href="#times-tables" class="jump-link">Times tables</a>
   </nav>
@@ -20,14 +20,26 @@ permalink: /books/
   <div class="om-body">
 
     <section id="ebook" style="margin-bottom:3rem;">
-  <h2 class="section-label">Ebook</h2>
-  <div class="books-grid single">
+  <h2 class="section-label">Ebooks</h2>
+  <div class="books-grid">
     <div class="book-card">
       <div class="book-covers">
-        <img src="{{ site.baseurl }}/assets/images/2026-Maths-SATs-front.jpg" alt="2026 Maths SATs ebook front cover">
+        <img src="{{ site.baseurl }}/assets/images/2027-Maths-SATs-front.jpg" alt="2027 Maths SATs ebook front cover">
       </div>
-      <div class="book-title">2026 Maths SATs</div>
-      <a href="https://amzn.to/4a3XxiU" class="btn-amazon" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
+      <div class="book-title">2027 Maths SATs</div>
+      <a href="https://link.amazon/B0cX08A0G" class="btn-amazon" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
+    </div>
+    <div class="book-card">
+      <div class="book-covers">
+        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-Edexcel-coming-soon.svg" alt="2027 GCSE Maths Edexcel ebook, coming soon">
+      </div>
+      <div class="book-title">2027 GCSE Maths Edexcel</div>
+    </div>
+    <div class="book-card">
+      <div class="book-covers">
+        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-AQA-coming-soon.svg" alt="2027 GCSE Maths AQA ebook, coming soon">
+      </div>
+      <div class="book-title">2027 GCSE Maths AQA</div>
     </div>
   </div>
 </section>
