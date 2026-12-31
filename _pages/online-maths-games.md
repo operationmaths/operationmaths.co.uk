@@ -137,6 +137,8 @@ body.game-on #om-games .seats{gap:3px;margin-bottom:2px}body.game-on #om-games .
 @media(max-width:1000px) and (min-width:691px){#om-games .play.setup{grid-template-columns:minmax(0,27%) minmax(0,1fr);gap:12px;padding:14px 10px}#om-games .setup .panel fieldset,#om-games .setup .foot{padding:.9rem 1rem}#om-games .setup .chips{gap:6px}#om-games .setup .chips label{padding-inline:9px;font-size:13.5px;min-height:36px}#om-games .how{padding-inline:12px}}
 @media(max-width:690px){#om-games .setup>.pic{width:min(100%,150px)}}
 #om-games .game-info{max-width:1190px;margin:10px auto 34px;padding:0 max(2vw,16px);color:var(--mid)}#om-games .game-info h2{text-align:left;font-size:22px;color:var(--ink);margin:26px 0 8px}#om-games .game-info h3{font-size:16px;letter-spacing:0;text-transform:none;color:var(--ink);margin:14px 0 2px}#om-games .game-info p{max-width:75ch}#om-games .game-info p+p{margin-top:8px}#om-games .game-info ul{list-style:disc;padding-left:20px;margin:0;text-align:left;font-weight:400;columns:2;column-gap:40px}#om-games .game-info li{margin:0 0 5px;break-inside:avoid}#om-games .game-info a{color:var(--blue-dark)}body.game-on #om-games .game-info,#om-games #p-snakes:has(.inlobby)~.game-info{display:none}@media(max-width:760px){#om-games .game-info{padding:0 16px}#om-games .game-info ul{columns:1}}
+/* the wording under the game lines up with the picture and the options */
+#om-games .game-info p{max-width:none}#om-games .game-info ul{columns:1;margin-top:8px}@media(min-width:691px) and (max-width:1000px){#om-games .game-info{padding-inline:10px}}
 </style>
 
 <section class="om-hero" style="min-height:0; padding: 4rem 2rem 1rem;">
@@ -163,46 +165,23 @@ body.game-on #om-games .seats{gap:3px;margin-bottom:2px}body.game-on #om-games .
 <div class="lobby" id="lobby" hidden></div>
 <div id="game" hidden><div class="seats" id="seats"></div><div id="act"></div><p id="log" class="log" aria-live="polite"></p></div></div></div>
 </div></section>
+{% comment %} The wording under the game. The first part only shows while game codes are switched on. {% endcomment %}
 <section class="game-info">
-  <h2>Maths snakes and ladders online</h2>
-  <p>Roll the dice, answer a maths question and move your counter if you are right. Climb the ladders, watch out for the snakes and be the first to land on the last square.</p>
-  {% comment %} FAY TO CHECK: "It is free and you do not need an account." {% endcomment %}
-  {% if codes %}<p>Play against the computer, share one device or use a game code to play on different devices, with up to four players. It is free and you do not need an account.</p>{% else %}<p>Play against the computer or share one device with two, three or four players. It is free and you do not need an account.</p>{% endif %}
-
-  <h2>What can you practise?</h2>
-  <ul>
-    <li><strong>Times tables and division:</strong> choose one table or several, from 2 to 12</li>
-    <li><strong>Number bonds:</strong> to 10, 20 and 100</li>
-    <li><strong>Doubling and halving:</strong> doubles to 10 and halves to 20</li>
-    <li><strong>Multiplying and dividing:</strong> by 10, 100 and 1,000</li>
-    <li><strong>Rounding:</strong> to whole numbers, 10, 100, 1,000, decimal places and significant figures</li>
-    <li><strong>Fractions, decimals and percentages:</strong> converting between them</li>
-    <li><strong>Fractions of numbers:</strong> from unit fractions to larger numbers</li>
-    <li><strong>Metric conversions:</strong> length, mass and capacity</li>
-    <li><strong>Powers and roots:</strong> squares, cubes, square roots and cube roots</li>
-    <li><strong>Multiples</strong></li>
-  </ul>
-
-  <h2>Common questions</h2>
-  <h3>What age is the game for?</h3>
-  {% comment %} FAY TO CHECK: the key stages and years in this answer. {% endcomment %}
-  <p>Most of the questions suit KS2, which is Years 3 to 6. Number bonds, doubles and halves also suit KS1. Significant figures, powers and roots are good practice for KS3.</p>
-  <h3>Can two people play?</h3>
-  {% if codes %}<p>Yes. Two, three or four players can take turns on the same device. They can also play on their own devices: one player starts a game and gives the code to the others. You can also play on your own against the computer.</p>{% else %}<p>Yes. Two, three or four players can take turns on the same device. You can also play on your own against the computer.</p>{% endif %}
-  <h3>How long does a game take?</h3>
-  <p>It depends on the board. The smallest takes about 5 minutes and the largest takes about 20 minutes.</p>
-  <h3>Will it help with the Year 4 multiplication tables check?</h3>
-  <p>Yes, it is a fun way to practise the 2 to 12 times tables. The game is not timed, so try our <a href="{{ site.baseurl }}/online-maths-tests/#times-tables">online maths tests</a> for timed practice too.</p>
 {% if codes %}
   <h2 id="game-names">Your name and your game</h2>
   <p>You do not have to type a name. If you do, use your first name or a nickname, never your full name.</p>
-  <p>If you play on different devices, your name is only shown to the people in your game. It is deleted when a player leaves the game or when you close the page. We never ask for your email address, age or school.</p>
+  <p>If you play on different devices, only share your game code with people you know. Your name is only shown to the people in your game. It is deleted when a player leaves the game or when you close the page. We never ask for your email address, age or school.</p>
   <p>If you play against the computer or share one device, everything you type stays on your device.</p>
   <h3>For parents and teachers</h3>
-  <p>Games on different devices use Google Firebase to pass the moves from one device to another. The game is stored in Belgium and is deleted when a player leaves. If everyone closes the page without leaving the game, its settings and answers can stay there, but the names are removed. As with any website, Google receives each device’s internet address while it is connected.</p>
+  <p>These are the main risks when children play on different devices and what the game does about them.</p>
+  <ul>
+    <li><strong>Contact with strangers:</strong> there is no chat and no list of games to browse. Players need the six-character code to join and nobody new can join once a game has started. Anyone who has the code can join before then, so please ask children to share it only with people they know.</li>
+    <li><strong>Unkind or full names:</strong> names can be up to 12 characters and are not checked, so please remind children to use a first name or a nickname. Only the people in that game can see them.</li>
+    <li><strong>Personal information:</strong> there are no accounts and we do not ask for contact details. The game uses Google Firebase to pass names and moves between devices. It is stored in Belgium and is deleted when a player leaves. If everyone closes the page without leaving the game, its settings and answers can stay there, but the names are removed. As with any website, Google receives each device’s internet address while it is connected.</li>
+  </ul>
 {% endif %}
   <h2>More maths practice</h2>
-  <p>Try our <a href="{{ site.baseurl }}/online-maths-tests/">online maths tests</a>, <a href="{{ site.baseurl }}/worksheets-times-tables/">times tables worksheets</a> or <a href="{{ site.baseurl }}/sats-question-bank/">SATs question bank</a>.</p>
+  <p>Try our <a href="{{ site.baseurl }}/online-maths-tests/">online maths tests</a>, <a href="{{ site.baseurl }}/worksheets/">worksheets</a>, <a href="{{ site.baseurl }}/sats-question-bank/">SATs question bank</a> or <a href="{{ site.baseurl }}/gcse-question-bank/">GCSE question bank</a>.</p>
 </section>
 <dialog id="quit" aria-labelledby="quitt"><form method="dialog"><h2 id="quitt">Are you sure you want to quit?</h2><p id="quitall">This will end the game for everyone.</p><div class="two"><button value="no" class="game-start alt" autofocus>No, keep playing</button><button value="yes" class="game-start">Yes, quit</button></div></form></dialog>
 </div>
