@@ -741,11 +741,12 @@ function sittingRank(sitting){
   return year * 10 + (seasonOrder===undefined ? 1 : seasonOrder);
 }
 
-// Crossover questions display under their Foundation number except when
-// the Higher tier is isolated (see displayN), so for ordering purposes
-// they belong with the Foundation/Crossover block rather than the Higher
-// block, matching how the paper-order grouping below already reads them.
+// Foundation and Crossover questions come before Higher ones. Crossover
+// questions show their Foundation number except when the Higher tier is
+// selected (see displayN). In that view they join the Higher block, so the
+// Higher numbers run in order.
 function paperTierGroup(q){
+  if(state.tier==="Higher") return 1;
   return q.tier==="Higher" ? 1 : 0;
 }
 
@@ -804,35 +805,19 @@ function render(){
     lastFilterSignature = sig;
   }
   let list=QUESTIONS.filter(matches);
-  // Order of results.
-  // With NO filter on: group by question number first (so every paper's Q1s
-  // sit together, then every Q2, and so on), with paper number as the
-  // tiebreaker within that (Paper 1 before Paper 2 before Paper 3),
-  // Foundation/Crossover before Higher within that, and most recent sitting
-  // first within that - so you get P1 Nov Q1, P1 Sum Q1, P2 Nov Q1, P2 Sum Q1,
-  // P3 Nov Q1, P3 Sum Q1, then P1 Nov Q2, and so on.
-  // With ANY filter on (tier, paper, marks, strand or sub-strand): the newest
-  // sitting comes first, then paper number, then question number, then
-  // Foundation/Crossover before Higher, so whoever is searching a topic sees
-  // its most recent questions first.
-  const anyFilter = state.tier!=="all" || state.paper!=="all" || state.marks!=="all" || state.strands.size>0 || state.subtopic!=="all";
+  // Order of results, the same with or without filters: newest sitting first,
+  // then Foundation/Crossover before Higher, then paper number, then question
+  // number.
   list = list.slice().sort((a,b)=>{
     const [an,araw]=sortKey(a), [bn,braw]=sortKey(b);
     const paperA = parseInt(a.paperNum || (a.paper && a.paper.match(/Paper (\d)/) ? a.paper.match(/Paper (\d)/)[1] : '1'), 10);
     const paperB = parseInt(b.paperNum || (b.paper && b.paper.match(/Paper (\d)/) ? b.paper.match(/Paper (\d)/)[1] : '1'), 10);
     const groupA = paperTierGroup(a), groupB = paperTierGroup(b);
     const sitA = sittingRank(a.sitting), sitB = sittingRank(b.sitting);
-    if(anyFilter){
-      if(sitA !== sitB) return sitB - sitA;
-      if(paperA !== paperB) return paperA - paperB;
-      if(an !== bn) return an - bn;
-      if(groupA !== groupB) return groupA - groupB;
-      return araw.localeCompare(braw);
-    }
-    if(an !== bn) return an - bn;
-    if(paperA !== paperB) return paperA - paperB;
-    if(groupA !== groupB) return groupA - groupB;
     if(sitA !== sitB) return sitB - sitA;
+    if(groupA !== groupB) return groupA - groupB;
+    if(paperA !== paperB) return paperA - paperB;
+    if(an !== bn) return an - bn;
     return araw.localeCompare(braw);
   });
   currentList=list;
