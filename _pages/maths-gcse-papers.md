@@ -8,13 +8,12 @@ permalink: /maths-gcse-papers/
   <h1>GCSE maths <em>past papers</em></h1>
   <p>Past papers and mark schemes for Edexcel and AQA GCSE maths – Foundation and Higher. All PDFs are easy-print with no blank pages, so nothing is printed by accident.</p>
   <p class="om-hero-note">Past papers are the copyright of <a href="https://qualifications.pearson.com/en/qualifications/edexcel-gcses/mathematics-2015.html" target="_blank" rel="noopener noreferrer">Pearson</a> and <a href="https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300" target="_blank" rel="noopener noreferrer">AQA</a> and are provided here for revision purposes.</p>
+  <div style="margin-top:4px; text-align:center;">
+    <a href="{{ site.baseurl }}/gcse-grade-boundaries/" class="jump-link" style="background:var(--orange); border-color:var(--orange); color:#fff;">GCSE grade boundaries →</a>
+  </div>
 </section>
 <main>
   <div class="om-body">
-
-    <div class="om-section-hd" style="justify-content: flex-end;">
-      <a href="{{ site.baseurl }}/gcse-grade-boundaries/">View grade boundaries</a>
-    </div>
 
     <div class="board-section">
       <h2 class="section-heading">Edexcel</h2>
