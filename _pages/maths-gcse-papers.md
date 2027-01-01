@@ -12,6 +12,17 @@ permalink: /maths-gcse-papers/
     <a href="{{ site.baseurl }}/gcse-grade-boundaries/" class="jump-link" style="background:var(--orange); border-color:var(--orange); color:#fff;">GCSE grade boundaries →</a>
   </div>
 </section>
+<style>
+  @media (min-width: 900px) {
+    .om-body .board-section .topic-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  .topic-card.ebook-card .card-bar { background: var(--orange); }
+  .ebook-body { display: flex; align-items: center; gap: 10px; padding: 14px 12px; }
+  .ebook-body img { width: 70px; height: auto; flex-shrink: 0; }
+  .ebook-body h3.card-title { margin: 0 0 3px; font-size: 16px; }
+  .ebook-body p { margin: 0 0 10px; font-size: 11.5px; line-height: 1.35; color: #6b7280; }
+  .ebook-body .btn-amazon { display: inline-block; width: auto; margin: 0; padding: 7px 8px; font-size: 11.5px; white-space: nowrap; }
+</style>
 <main>
   <div class="om-body">
 
@@ -32,6 +43,17 @@ permalink: /maths-gcse-papers/
             <span class="card-cta">View papers <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></span>
           </div>
         </a>
+        <div class="topic-card ebook-card">
+          <div class="card-bar"></div>
+          <div class="card-body ebook-body">
+            <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-Edexcel-front.jpg" alt="2027 Edexcel GCSE Maths ebook front cover">
+            <div>
+              <h3 class="card-title">2027 ebook</h3>
+              <p>Parents&rsquo; guide to Edexcel GCSE maths</p>
+              <a href="https://link.amazon/B07H6qCge" class="btn-amazon" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
+            </div>
+          </div>
+        </div>
         <a href="{{ site.baseurl }}/gcse-question-bank/" class="topic-card blue">
           <div class="card-bar"></div>
           <div class="card-body">
@@ -59,8 +81,21 @@ permalink: /maths-gcse-papers/
             <span class="card-cta">View papers <span class="btn-arrow" style="display:inline-block; transform:rotate(-90deg);">↓</span></span>
           </div>
         </a>
+        <div class="topic-card ebook-card">
+          <div class="card-bar"></div>
+          <div class="card-body ebook-body">
+            <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-AQA-front.jpg" alt="2027 AQA GCSE Maths ebook front cover">
+            <div>
+              <h3 class="card-title">2027 ebook</h3>
+              <p>Parents&rsquo; guide to AQA GCSE maths</p>
+              <a href="https://link.amazon/B03CY0amN" class="btn-amazon" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
+
+    <p style="margin:2rem 0 0; text-align:center; font-size:13px; color:#6b7280;">(As an Amazon Associate I earn from qualifying purchases.)</p>
 
   </div>
 </main>
