@@ -37,8 +37,8 @@ permalink: /maths-sats-papers/
         <img src="{{ site.baseurl }}/assets/images/2027-Maths-SATs-front.jpg" alt="2027 Maths SATs ebook cover" width="240" height="320" loading="lazy" decoding="async">
       </div>
       <div class="promo-text">
-        <strong>Preparing for the 2027 maths SATs?</strong>
-        <span>Get the parent's guide eBook.</span>
+        <strong>Is your child preparing for the 2027 maths SATs?</strong>
+        <span>Find out everything you need to know to help them feel ready.</span>
       </div>
       <a href="https://link.amazon/B08knfmPD" class="btn btn-orange" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
     </div>
