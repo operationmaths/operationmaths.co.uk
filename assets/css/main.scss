@@ -859,3 +859,7 @@ main { flex: 1; }
 
 /* less space below the Covid note */
 .covid-strip + .om-body { padding-top: 20px; }
+
+/* wider intro text so it takes fewer lines */
+.om-hero:not(:has(.om-hero-content)) p,
+.page-hero p { max-width: 1000px; }
