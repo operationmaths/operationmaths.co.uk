@@ -37,6 +37,17 @@ permalink: /maths-gcse-papers/aqa-foundation/
   </div>
 
   <div class="om-body">
+    <div class="promo-card promo-slim">
+      <div class="promo-thumb" aria-hidden="true">
+        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-AQA-front.jpg" alt="2027 AQA GCSE Maths ebook cover" width="240" height="384" loading="lazy" decoding="async">
+      </div>
+      <div class="promo-text">
+        <strong>Is your child sitting AQA GCSE maths in 2027?</strong>
+        <span>Find out everything you need to know to help them feel ready.</span>
+      </div>
+      <a href="https://link.amazon/B03CY0amN" class="btn btn-orange" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
+    </div>
+
     <!-- ── NOVEMBER 2025 ── -->
     <section id="y2025nov" class="year-section">
       <h2 class="section-heading">November 2025</h2>
