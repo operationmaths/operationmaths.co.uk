@@ -31,17 +31,17 @@ permalink: /books/
     </div>
     <div class="book-card">
       <div class="book-covers">
-        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-Edexcel-front.jpg" alt="2027 GCSE Maths Edexcel ebook front cover">
+        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-Edexcel-front.jpg" alt="2027 Edexcel GCSE Maths ebook front cover">
       </div>
-      <div class="book-title">2027 GCSE Maths Edexcel</div>
-      <div class="btn-amazon" style="background:#6b7280; cursor:default;">Coming soon</div>
+      <div class="book-title">2027 Edexcel GCSE Maths</div>
+      <a href="https://link.amazon/B07H6qCge" class="btn-amazon" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
     </div>
     <div class="book-card">
       <div class="book-covers">
-        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-AQA-front.jpg" alt="2027 GCSE Maths AQA ebook front cover">
+        <img src="{{ site.baseurl }}/assets/images/2027-GCSE-Maths-AQA-front.jpg" alt="2027 AQA GCSE Maths ebook front cover">
       </div>
-      <div class="book-title">2027 GCSE Maths AQA</div>
-      <div class="btn-amazon" style="background:#6b7280; cursor:default;">Coming soon</div>
+      <div class="book-title">2027 AQA GCSE Maths</div>
+      <a href="https://link.amazon/B03CY0amN" class="btn-amazon" target="_blank" rel="noopener sponsored">View on Amazon <span class="btn-arrow" style="display:inline-block; transform:rotate(-135deg);">↓</span></a>
     </div>
   </div>
 </section>
