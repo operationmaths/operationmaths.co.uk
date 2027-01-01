@@ -839,3 +839,23 @@ main { flex: 1; }
 @media print {
   .back-to-top { display: none !important; }
 }
+
+/* ── INNER PAGE HEROES – compact spacing (homepage keeps its own) ── */
+.om-hero:not(:has(.om-hero-content)),
+.page-hero { min-height: 0 !important; padding-top: 32px !important; padding-bottom: 32px !important; }
+.om-hero:not(:has(.om-hero-content))::after,
+.page-hero::after { display: none !important; }
+.om-hero:not(:has(.om-hero-content)) > :last-child,
+.page-hero > :last-child { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+
+/* past paper pages – tighter gaps around the note, button and date links */
+.sats-page .om-hero .om-hero-note { margin-bottom: 1rem; }
+.sats-page .om-hero .jump-links { margin-top: 20px !important; }
+
+@media (max-width: 600px) {
+  .om-hero:not(:has(.om-hero-content)),
+  .page-hero { padding-top: 24px !important; padding-bottom: 24px !important; }
+}
+
+/* less space below the Covid note */
+.covid-strip + .om-body { padding-top: 20px; }
